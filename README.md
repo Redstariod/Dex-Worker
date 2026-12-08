@@ -1,9 +1,12 @@
-# Dex Worker
+<p align="center">
+  <strong>A modern Windows desktop file manager.</strong>
+  <br>
+  Built with simplicity, functionality and a focus on performance.
+</p>
 
-\<p align="center">   \<strong>A modern Windows desktop file manager.\</strong>   \<br/>   Built with simplicity, functionality and a focus on performance. \</p>
-
-\<p align="center">   \<em>Discover. Organize. Work.\</em> \</p>
-
+<p align="center">
+  <em>Discover. Organize. Work.</em>
+</p>
 ---
 
 ## About
