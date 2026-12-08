@@ -7,7 +7,6 @@
 <p align="center">
   <em>Discover. Organize. Work.</em>
 </p>
----
 
 ## About
 
